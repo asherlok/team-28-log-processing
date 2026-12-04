@@ -4,10 +4,10 @@ Takes a .csv from a test in CubeGUI and creates graphs of pitch, yaw, elevator P
 
 ## Setup and Use
 1. Clone the repository
-```powershell
-git clone https://github.com/asherlok/team-28-log-processing.git
-cd team-28-log-processing
-```
+    ```powershell
+    git clone https://github.com/asherlok/team-28-log-processing.git
+    cd team-28-log-processing
+    ```
 2. Create a virtual environment in the terminal and install Matplotlib
 
    ```powershell
